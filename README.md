@@ -1,1 +1,11 @@
 # embernestlabs-dev.github.io
+
+Website of **EmberNest Labs**: Android games and apps.
+Live at https://embernestlabs-dev.github.io/
+
+- `index.html`: single-page site (Games, Apps, EV Database MCP, About, Contact)
+- `assets/`: styles, script and images
+- `sitemap.xml`, `robots.txt`: search engine files
+- `app-ads.txt`, `PRIVACY_POLICY*.html`: **do not modify or delete**
+
+Contact form: uses [Web3Forms](https://web3forms.com) with hCaptcha. Put the access key in `index.html` (`access_key` field).

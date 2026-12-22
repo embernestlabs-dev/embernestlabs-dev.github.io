@@ -123,6 +123,7 @@
           form.reset();
           if (window.hcaptcha) window.hcaptcha.reset();
           say("Thanks! Your message has been sent. We'll get back to you by email.", "ok");
+          document.dispatchEvent(new CustomEvent("contact:sent"));
         } else {
           say(json.message || "Something went wrong. Please try again.", "err");
         }

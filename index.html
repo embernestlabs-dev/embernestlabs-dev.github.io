@@ -34,6 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://play-lh.googleusercontent.com">
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
 
@@ -385,13 +386,23 @@
         <a href="#apps">Apps</a>
         <a href="#ev-mcp">EV Database MCP</a>
         <a href="/PRIVACY_POLICY_1.0.html">Privacy Policy</a>
+        <a href="#" data-open-consent>Cookie settings</a>
         <a href="https://play.google.com/store/apps/dev?id=5262416106287431548" target="_blank" rel="noopener">Google Play</a>
       </nav>
       <p class="footer__copy">© <span id="year">2026</span> EmberNest Labs. Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </div>
   </footer>
 
+  <div class="consent" id="consent" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+    <p><b>We use analytics cookies</b> to understand how visitors use this site (Google Analytics for Firebase). No advertising cookies. You can change your choice anytime via "Cookie settings" in the footer.</p>
+    <div class="consent__actions">
+      <button class="btn btn--ghost btn--small" type="button" data-consent="decline">Decline</button>
+      <button class="btn btn--small" type="button" data-consent="accept">Accept</button>
+    </div>
+  </div>
+
   <script src="https://web3forms.com/client/script.js" async defer></script>
   <script src="/assets/js/main.js" defer></script>
+  <script type="module" src="/assets/js/analytics.js"></script>
 </body>
 </html>

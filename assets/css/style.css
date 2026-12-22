@@ -197,6 +197,19 @@ p { margin: 0 0 1em; }
 .footer nav a:hover { color: var(--ember-2); }
 .footer__copy { color: #6b7790; font-size: .8rem; margin: 0; }
 
+/* Consent banner */
+.consent { position: fixed; z-index: 60; left: 50%; bottom: 20px; width: min(720px, calc(100% - 32px));
+  transform: translate(-50%, 24px); opacity: 0; transition: transform .3s var(--ease), opacity .3s;
+  display: flex; align-items: center; gap: 20px; padding: 18px 22px; border-radius: 18px;
+  background: rgba(11, 18, 34, .96); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--line); box-shadow: var(--shadow); font-size: .9rem; color: var(--muted); }
+.consent[hidden] { display: none; }
+.consent.is-open { transform: translate(-50%, 0); opacity: 1; }
+.consent p { margin: 0; }
+.consent b { color: var(--text); }
+.consent__actions { display: flex; gap: 10px; flex-shrink: 0; }
+@media (max-width: 620px) { .consent { flex-direction: column; align-items: stretch; } .consent__actions .btn { flex: 1; } }
+
 /* Reveal animation */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
 .reveal.is-visible { opacity: 1; transform: none; }

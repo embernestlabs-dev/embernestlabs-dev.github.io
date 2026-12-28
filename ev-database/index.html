@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EV Database documentation – EmberNest Labs</title>
+  <meta name="description" content="How to use EV Database in Claude, ChatGPT, Gemini, Grok and other AI apps: setup, tools, prices, payment in USDC on Base, and web addresses for programs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://embernestlabs-dev.github.io/ev-database/">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EmberNest Labs">
+  <meta property="og:title" content="EV Database documentation – EmberNest Labs">
+  <meta property="og:description" content="How to use EV Database in Claude, ChatGPT, Gemini, Grok and other AI apps: setup, tools, prices, payment in USDC on Base, and web addresses for programs.">
+  <meta property="og:url" content="https://embernestlabs-dev.github.io/ev-database/">
+  <meta property="og:image" content="https://embernestlabs-dev.github.io/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/doc.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav is-scrolled doc__nav">
+    <div class="container nav__inner">
+      <a class="brand" href="/"><img src="/assets/img/logo-96.png" width="40" height="40" alt=""><span>EmberNest <b>Labs</b></span></a>
+      <a class="doc__back" href="/#ev-mcp">← Back to the website</a>
+    </div>
+  </header>
+  <main id="main" class="doc container">
+    <h1 id="ev-database-documentation">EV Database: documentation</h1>
+    <details class="doc__toc"><summary>On this page</summary><div class="toc">
+<ul>
+<li><a href="#what-is-in-the-database">What is in the database</a></li>
+<li><a href="#quick-start">Quick start</a></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#levels-and-prices">Levels and prices</a></li>
+<li><a href="#how-to-pay">How to pay</a></li>
+<li><a href="#web-addresses">Web addresses</a></li>
+<li><a href="#answers">Answers</a></li>
+<li><a href="#limits">Limits</a></li>
+<li><a href="#problems-and-answers">Problems and answers</a></li>
+<li><a href="#if-something-goes-wrong-with-a-purchase">If something goes wrong with a purchase</a></li>
+<li><a href="#accuracy">Accuracy</a></li>
+<li><a href="#contact-and-privacy">Contact and privacy</a></li>
+</ul>
+</div>
+</details>
+    
+<p>EV Database gives AI assistants, programs and people structured specifications of electric vehicles sold. Search is free. Detailed specifications are paid per lookup in USDC, with no account and no subscription.</p>
+<p><strong>Addresses</strong></p>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Address</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>https://ev-mcp.evatlas.workers.dev/ev</code></td>
+<td>MCP server for AI assistants and agents</td>
+</tr>
+<tr>
+<td><code>https://ev-mcp.evatlas.workers.dev/api</code></td>
+<td>Web addresses for programs, with the price list</td>
+</tr>
+<tr>
+<td><code>https://ev-mcp.evatlas.workers.dev/pay</code></td>
+<td>Page for buying by hand with a browser wallet</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-in-the-database">What is in the database</h2>
+<ul>
+<li>Battery, real-world range, charging, performance, dimensions, towing, safety ratings and V2L/V2H/V2G support, plus prices in Germany, the Netherlands and the UK.</li>
+<li>More than 1,500 vehicles from 79 makes, and growing. Search is free, so check that your car is listed before you buy. A search with no match lists every make available.</li>
+<li>Each vehicle shows when its data was last updated (<code>data_updated_at</code>).</li>
+<li>Not every value is known for every vehicle. Unknown values are left out of the answer.</li>
+</ul>
+<h2 id="quick-start">Quick start</h2>
+<p>Any AI app that accepts a remote MCP server can use EV Database. These are the details to enter:</p>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td><code>EV Database</code> (or <code>ev-database</code> where spaces are not allowed)</td>
+</tr>
+<tr>
+<td>Server address (URL)</td>
+<td><code>https://ev-mcp.evatlas.workers.dev/ev</code></td>
+</tr>
+<tr>
+<td>Description, if asked</td>
+<td>Electric vehicle specifications: search cars for free by make, body type, drive or seats; paid details on battery, range, charging, dimensions, towing and safety, and comparisons.</td>
+</tr>
+<tr>
+<td>Sign-in / authentication</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Transport, if asked</td>
+<td>Streamable HTTP</td>
+</tr>
+</tbody>
+</table></div>
+<p>Menus change often. If yours looks different, look for "custom connector" or "MCP server" in the app's settings.</p>
+<h3 id="claude">Claude</h3>
+<ol>
+<li>Open <strong>Customize → Connectors</strong>, select <strong>Add</strong>, then <strong>Add custom connector</strong>.</li>
+<li>Enter the URL and, if asked, the name. Leave sign-in empty.</li>
+<li>Click <strong>Add</strong> and enable the connector in a chat.</li>
+</ol>
+<p>The Free plan allows one custom connector.</p>
+<h3 id="chatgpt">ChatGPT</h3>
+<ol>
+<li>On the web, open <a target="_blank" rel="noopener" href="https://chatgpt.com/plugins">chatgpt.com/plugins</a>.</li>
+<li>Select the plus button, then <strong>Add custom MCP server</strong>.</li>
+<li>Enter the name, description and URL. Authentication: <strong>No authentication</strong>.</li>
+<li>Tick <strong>I understand and want to continue</strong>, then select <strong>Create as a plugin</strong> and install it.</li>
+<li>In a chat, type <code>@</code> and choose EV Database.</li>
+</ol>
+<p>Whether you see this option depends on your plan and workspace settings.</p>
+<h3 id="gemini-app">Gemini app</h3>
+<ol>
+<li>On a computer, open <a target="_blank" rel="noopener" href="https://gemini.google.com">gemini.google.com</a>, then <strong>Settings → Connected Apps</strong>.</li>
+<li>Under <strong>Custom apps</strong>, click <strong>Add a custom app</strong>, enter the URL and click <strong>Next</strong>.</li>
+<li>In a chat, type <code>@</code> and choose the app. It then also works in the Gemini mobile app.</li>
+</ol>
+<p>Google currently offers this only in the United States, in English, to people aged 18 or over with a personal Google Account and History turned on.</p>
+<h3 id="gemini-cli">Gemini CLI</h3>
+<p>Add this to <code>settings.json</code>:</p>
+<pre><code>{ &quot;mcpServers&quot;: { &quot;ev-database&quot;: { &quot;httpUrl&quot;: &quot;https://ev-mcp.evatlas.workers.dev/ev&quot; } } }
+</code></pre>
+<h3 id="grok">Grok</h3>
+<ol>
+<li>Open <a target="_blank" rel="noopener" href="https://grok.com/connectors">grok.com/connectors</a>.</li>
+<li>Click <strong>New Connector</strong>, then <strong>Custom</strong>, and enter the URL.</li>
+</ol>
+<h3 id="mistral-le-chat-vibe">Mistral (Le Chat / Vibe)</h3>
+<ol>
+<li>Open <strong>Connectors</strong>, click <strong>+ Add Connector</strong> and choose the <strong>Custom MCP Connector</strong> tab.</li>
+<li>Name: <code>ev-database</code>. Enter the URL and description, then click <strong>Connect</strong>.</li>
+</ol>
+<p>In an organisation, only an administrator can do this.</p>
+<h3 id="perplexity">Perplexity</h3>
+<ol>
+<li>Open <strong>Plugins</strong> in the sidebar, then <strong>Add custom → Add MCP connector</strong>, and choose <strong>Remote</strong>.</li>
+<li>Enter the name, URL and description. Under <strong>Advanced</strong>, choose Authentication <strong>None</strong> and Transport <strong>Streamable HTTP</strong>.</li>
+<li>Tick the acknowledgement and select <strong>Add as plugin</strong>.</li>
+</ol>
+<p>In an organisation, an administrator may need to allow this first.</p>
+<h3 id="microsoft-copilot-studio">Microsoft Copilot Studio</h3>
+<ol>
+<li>On your agent's <strong>Tools</strong> page, select <strong>Add a tool → New tool → Model Context Protocol</strong>.</li>
+<li>Enter the name, description and URL. Authentication: <strong>None</strong>.</li>
+</ol>
+<p>This is for agents built in Copilot Studio, not for the general Copilot chat.</p>
+<h3 id="claude-code">Claude Code</h3>
+<pre><code>claude mcp add --transport http ev-database https://ev-mcp.evatlas.workers.dev/ev
+</code></pre>
+<h3 id="cursor">Cursor</h3>
+<p>Add this to <code>mcp.json</code>:</p>
+<pre><code>{ &quot;mcpServers&quot;: { &quot;ev-database&quot;: { &quot;url&quot;: &quot;https://ev-mcp.evatlas.workers.dev/ev&quot; } } }
+</code></pre>
+<h3 id="vs-code-github-copilot">VS Code (GitHub Copilot)</h3>
+<p>Open the Command Palette, run <strong>MCP: Add Server</strong>, choose <strong>HTTP</strong> and enter the URL.</p>
+<h3 id="try-asking">Try asking</h3>
+<ul>
+<li>"Find electric SUVs from BMW in EV Database."</li>
+<li>"Which electric vans with nine seats are there?"</li>
+<li>"Which EV data fields can I get, and what do they cost?"</li>
+</ul>
+<p>These are free. For paid details, the assistant shows the price first. AI apps usually have no wallet of their own, so to pay you use one of the ways under <em>How to pay</em>.</p>
+<h2 id="tools">Tools</h2>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>search_models</code></td>
+<td>Finds vehicles by name, make, body type, segment, drive or seats. 10 per page</td>
+<td>Free</td>
+</tr>
+<tr>
+<td><code>describe_fields</code></td>
+<td>Lists every field, its unit and its level</td>
+<td>Free</td>
+</tr>
+<tr>
+<td><code>get_vehicle_full_specs</code></td>
+<td>Specifications of one vehicle</td>
+<td>Paid</td>
+</tr>
+<tr>
+<td><code>compare_vehicles</code></td>
+<td>2 or 3 vehicles side by side</td>
+<td>Paid</td>
+</tr>
+<tr>
+<td><code>query_ev_segment</code></td>
+<td>Filters and ranks vehicles. Up to 10 vehicles and 12 fields per call</td>
+<td>Paid</td>
+</tr>
+</tbody>
+</table></div>
+<p>All tools only read data.</p>
+<h2 id="levels-and-prices">Levels and prices</h2>
+<p>Prices are in USDC per call and include the network fee.</p>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>L1 Basic</th>
+<th>L2 Technical</th>
+<th>L3 Pro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One vehicle</td>
+<td>0.022</td>
+<td>0.102</td>
+<td>0.252</td>
+</tr>
+<tr>
+<td>Compare 2-3 vehicles</td>
+<td>0.042</td>
+<td>0.252</td>
+<td>0.502</td>
+</tr>
+<tr>
+<td>Filter and rank</td>
+<td>0.202</td>
+<td>0.502</td>
+<td>not offered</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>L1 Basic:</strong> prices, usable battery, real and WLTP range, charging speed and time, acceleration, top speed, power, cargo space.</li>
+<li><strong>L2 Technical:</strong> L1 plus range and consumption in cold and mild weather, WLTP details, battery type, safety ratings, dimensions, weights, towing, heat pump and V2L/V2H/V2G.</li>
+<li><strong>L3 Pro:</strong> L2 plus home and fast charging tables, long-trip times, battery cells and warranty, and platform.</li>
+</ul>
+<p>An unknown vehicle, an invalid filter or a query with no matches is free.</p>
+<h2 id="how-to-pay">How to pay</h2>
+<p>Payments use the open x402 standard with <strong>USDC on the Base network</strong>. You need no ETH. You must be 18 or over to buy.</p>
+<p><strong>The receiver is always <code>0x04aEE45B503191F2a1D5DebAa3B057Ac44b4Bc58</code>. Do not approve a payment to any other address.</strong></p>
+<h3 id="by-hand-in-the-browser">By hand, in the browser</h3>
+<ol>
+<li>Open <code>https://ev-mcp.evatlas.workers.dev/pay</code> in a browser with a wallet such as MetaMask.</li>
+<li>Choose 1 to 3 vehicles and a level.</li>
+<li>Click <strong>Connect wallet and pay</strong> and check the amount and receiver before you sign.</li>
+<li>You get a table, a JSON download and a link to the receipt.</li>
+</ol>
+<h3 id="from-an-ai-chat">From an AI chat</h3>
+<p>Add a wallet connector that supports x402, such as Coinbase's Wallet MCP (<code>https://wallet-mcp.coinbase.com</code>). The assistant can then buy through the web addresses, and you approve the payment in your wallet. This wallet is a separate service with its own terms. We do not operate it.</p>
+<h3 id="from-your-own-program">From your own program</h3>
+<p>Any x402 client works:</p>
+<ol>
+<li>Request a paid address. The answer is <code>402</code>, with the price in the <code>PAYMENT-REQUIRED</code> header.</li>
+<li>Sign the payment and repeat the request with the <code>PAYMENT-SIGNATURE</code> header.</li>
+<li>The answer contains the data and a <code>receipt</code>.</li>
+</ol>
+<p><strong>Set a spending limit, and use a separate wallet that holds only a small amount.</strong> Never share your recovery phrase or private key. We will never ask for them.</p>
+<h2 id="web-addresses">Web addresses</h2>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Address</th>
+<th>Example</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/api/search</code></td>
+<td><code>?make=BMW&amp;body_type=SUV</code></td>
+<td>Free</td>
+</tr>
+<tr>
+<td><code>/api/fields</code></td>
+<td></td>
+<td>Free</td>
+</tr>
+<tr>
+<td><code>/api/specs</code></td>
+<td><code>?vehicle_id=kia-ev5-60-3-kwh-my27&amp;level=L2</code></td>
+<td>Paid</td>
+</tr>
+<tr>
+<td><code>/api/compare</code></td>
+<td><code>?vehicle_ids=kia-ev5-60-3-kwh-my27,bmw-ix3-40-xdrive-my27&amp;level=L1</code></td>
+<td>Paid</td>
+</tr>
+<tr>
+<td><code>/api/segment</code></td>
+<td><code>?level=L1&amp;where=drive:eq:AWD;range_real_km:gte:400&amp;sort_by=dc_10_80_min&amp;sort_order=asc&amp;columns=price_de,range_real_km,dc_10_80_min</code></td>
+<td>Paid</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Search:</strong> <code>q</code>, <code>make</code>, <code>body_type</code>, <code>segment</code>, <code>drive</code>, <code>min_seats</code>, <code>limit</code>, <code>offset</code>.</li>
+<li><strong>Filters</strong> in <code>where</code> are written <code>field:operator:value</code> and separated by <code>;</code>. Operators: <code>eq</code>, <code>ne</code>, <code>gte</code>, <code>lte</code>, <code>contains</code>. Up to 6 filters.</li>
+<li>A misspelt parameter is refused, so you never pay for an answer that ignored it.</li>
+</ul>
+<h2 id="answers">Answers</h2>
+<p>Answers are JSON.</p>
+<pre><code class="language-json">{
+  &quot;total_matches&quot;: 1,
+  &quot;showing&quot;: &quot;1-1&quot;,
+  &quot;units&quot;: { &quot;seats&quot;: &quot;people&quot; },
+  &quot;items&quot;: [
+    { &quot;vehicle_id&quot;: &quot;kia-ev5-60-3-kwh-my27&quot;, &quot;name&quot;: &quot;Kia EV5 60.3 kWh (MY27)&quot;, &quot;make&quot;: &quot;Kia&quot;,
+      &quot;body_type&quot;: &quot;SUV&quot;, &quot;seats&quot;: 5, &quot;drive&quot;: &quot;Front&quot;, &quot;data_updated_at&quot;: &quot;2026-12-08 18:32:53&quot; }
+  ]
+}
+</code></pre>
+<ul>
+<li><code>items</code> holds one object per vehicle. <code>units</code> gives the units once for all of them.</li>
+<li><code>next_offset</code> appears when there is another page. In a paid tool, each page is a separate purchase.</li>
+<li><code>receipt</code> in a paid web answer holds the amount, the transaction and its link. Over MCP it is in <code>_meta["x402/payment-response"]</code>.</li>
+</ul>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>60 requests a minute per IP address.</li>
+<li>One payment per paid call. Calls can run one after another without any setup.</li>
+</ul>
+<h2 id="problems-and-answers">Problems and answers</h2>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Payment required</code></td>
+<td>Normal: this is the price request. Pay with one of the ways above</td>
+</tr>
+<tr>
+<td><code>Unknown vehicle_id</code></td>
+<td>Take the ID from search. You were not charged</td>
+</tr>
+<tr>
+<td><code>insufficient_balance</code></td>
+<td>Your wallet has too little USDC <strong>on Base</strong></td>
+</tr>
+<tr>
+<td>"Your payment was sent, but Base has not confirmed it"</td>
+<td>Open the transaction before paying again. If it went through and you have no data, contact us</td>
+</tr>
+<tr>
+<td>"Payment did not go through. You were not charged"</td>
+<td>No USDC left your wallet. Try again</td>
+</tr>
+<tr>
+<td><code>429 Too many requests</code></td>
+<td>Wait a minute</td>
+</tr>
+<tr>
+<td>A wallet warning about the page</td>
+<td>Check that the address is exactly <code>ev-mcp.evatlas.workers.dev</code> and that the amount and receiver are right. If anything differs, do not sign</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="if-something-goes-wrong-with-a-purchase">If something goes wrong with a purchase</h2>
+<p><strong>If you paid and did not receive the data, we refund the USDC.</strong></p>
+<ol>
+<li>E-mail <strong><a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></strong> with the transaction link and what you tried to buy.</li>
+<li>We compare the transaction on the Base blockchain with our own payment record.</li>
+<li>If you paid and the data was not delivered, we send the USDC back <strong>to the wallet that paid</strong>, on Base. We never refund to a different address.</li>
+</ol>
+<p>A refused payment needs no refund, because no USDC left your wallet. Blockchain payments cannot be reversed, so a refund is a new transfer. We will never ask for your recovery phrase or for a payment to "unlock" a refund.</p>
+<h2 id="accuracy">Accuracy</h2>
+<p>Specifications can contain errors or change without notice, and real range depends on speed, weather and load. Confirm important details with the manufacturer or dealer before you buy a vehicle or rely on a value.</p>
+<p>EmberNest Labs is not affiliated with the vehicle manufacturers, the AI apps named here, Coinbase or MetaMask. Names and trademarks belong to their owners.</p>
+<h2 id="contact-and-privacy">Contact and privacy</h2>
+<ul>
+<li>Support and security reports: <strong><a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></strong></li>
+<li>Privacy: <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Database Privacy Policy</a></li>
+</ul>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/ev-database/">EV Database documentation</a>
+        <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Database privacy</a>
+        <a href="/PRIVACY_POLICY_1.0.html">Apps privacy</a>
+      </nav>
+      <p class="footer__copy">© 2026 EmberNest Labs</p>
+    </div>
+  </footer>
+</body>
+</html>

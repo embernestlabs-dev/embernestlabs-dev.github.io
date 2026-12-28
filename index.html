@@ -338,25 +338,28 @@
           <h2>EV Database MCP</h2>
           <p>The data behind EV Atlas, made available to AI assistants through the Model Context Protocol.</p>
         </header>
-        <!-- EV-MCP-DETAILS: replace this block with final details when the MCP is released -->
         <div class="mcp reveal">
           <div class="mcp__copy">
-            <span class="badge badge--soon">In development</span>
-            <h3>Ask your AI assistant about any EV</h3>
-            <p>EV Database MCP is a Model Context Protocol server that connects MCP-compatible AI assistants to the EV Atlas database, so they can answer electric vehicle questions with structured, up-to-date specs instead of guesses.</p>
+            <span class="badge badge--live">Live</span>
+            <h3>Ask your AI assistant about electric cars</h3>
+            <p>EV Database connects AI assistants and programs to structured electric vehicle specifications, so they can answer with real figures instead of guesses. Search is free. Detailed data costs from 0.022 USDC per lookup, with no account and no subscription.</p>
             <ul class="ticks">
-              <li>Vehicle specs: battery, range, efficiency, charging</li>
-              <li>V2X capabilities and safety ratings</li>
-              <li>Search and compare models side by side</li>
+              <li>Works with Claude, ChatGPT, Gemini, Grok and other MCP apps</li>
+              <li>Free search by make, body type, drive and seats</li>
+              <li>Battery, real-world range, charging, dimensions and towing</li>
+              <li>V2L/V2H/V2G support and safety ratings</li>
+              <li>Compare up to three models side by side</li>
             </ul>
-            <p class="fineprint">Full documentation, setup instructions and access details will be published here at launch.</p>
+            <p class="mcp__actions"><a class="btn" href="/ev-database/">Read the documentation</a> <a class="btn btn--ghost" href="https://ev-mcp.evatlas.workers.dev/pay" target="_blank" rel="noopener">Buy data by hand</a></p>
+            <p class="fineprint">Paid data uses USDC on the Base network. <a href="/EV_DATABASE_PRIVACY_POLICY.html">Privacy policy</a></p>
           </div>
-          <pre class="mcp__code" aria-label="Example request"><code><span class="c"># example conversation</span>
-<span class="k">you</span>  › Compare real-world range of two
-       compact EV SUVs in winter
-<span class="k">ai</span>   › <span class="s">calling ev-database.compare …</span>
+          <pre class="mcp__code" aria-label="Example conversation"><code><span class="c"># example conversation</span>
+<span class="k">you</span>  › Compare the Kia EV5 and
+       BMW iX3 40 for winter trips
+<span class="k">ai</span>   › <span class="s">calling search_models …</span>   free
        ✓ 2 vehicles found
-       ✓ specs, efficiency, charging curve
+<span class="k">ai</span>   › <span class="s">compare_vehicles, L2:</span> 0.252 USDC
+<span class="k">you</span>  › approve
 <span class="k">ai</span>   › Here's how they stack up …</code></pre>
         </div>
       </div>
@@ -424,6 +427,8 @@
         <a href="#apps">Apps</a>
         <a href="#ev-mcp">EV Database MCP</a>
         <a href="/PRIVACY_POLICY_1.0.html">Privacy Policy</a>
+        <a href="/ev-database/">EV Database documentation</a>
+        <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Database privacy</a>
         <a href="#" data-open-consent>Cookie settings</a>
         <a href="https://play.google.com/store/apps/dev?id=5262416106287431548" target="_blank" rel="noopener">Google Play</a>
       </nav>

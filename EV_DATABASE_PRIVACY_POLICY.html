@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EV Database Privacy Policy – EmberNest Labs</title>
+  <meta name="description" content="What data the EV Database MCP server, web addresses and payment page process, why, and how long it is kept.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://embernestlabs-dev.github.io/EV_DATABASE_PRIVACY_POLICY.html">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EmberNest Labs">
+  <meta property="og:title" content="EV Database Privacy Policy – EmberNest Labs">
+  <meta property="og:description" content="What data the EV Database MCP server, web addresses and payment page process, why, and how long it is kept.">
+  <meta property="og:url" content="https://embernestlabs-dev.github.io/EV_DATABASE_PRIVACY_POLICY.html">
+  <meta property="og:image" content="https://embernestlabs-dev.github.io/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/doc.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav is-scrolled doc__nav">
+    <div class="container nav__inner">
+      <a class="brand" href="/"><img src="/assets/img/logo-96.png" width="40" height="40" alt=""><span>EmberNest <b>Labs</b></span></a>
+      <a class="doc__back" href="/#ev-mcp">← Back to the website</a>
+    </div>
+  </header>
+  <main id="main" class="doc container">
+    <h1 id="privacy-policy-ev-database">Privacy Policy: EV Database</h1>
+    
+    
+<p><strong>Last updated:</strong> 28 December 2026</p>
+<p><strong>Service provider / data controller:</strong> EmberNest Labs ("we", "us")</p>
+<p><strong>Contact for privacy questions:</strong> <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></p>
+<p>This policy covers the EV Database service: the MCP server, the web addresses and the payment page at <code>ev-mcp.evatlas.workers.dev</code>. Our Android apps and games have their own <a href="/PRIVACY_POLICY_1.0.html">Privacy Policy</a>.</p>
+<h2 id="1-short-summary">1. Short summary</h2>
+<ul>
+<li>You need no account. We do not ask for your name, e-mail address or bank details.</li>
+<li>We do not receive your conversation with an AI assistant, only the request it sends to our tools.</li>
+<li>We keep technical request logs for up to 7 days to run and protect the service.</li>
+<li>If you try to pay, we record your public wallet address and the payment details.</li>
+<li>The service uses no advertising, no analytics and no tracking cookies. We do not sell your data.</li>
+<li>Blockchain payments are public and permanent. Nobody, including us, can delete them.</li>
+</ul>
+<h2 id="2-what-we-process">2. What we process</h2>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>When</th>
+<th>Why</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Technical request data:</strong> IP address, time, web address requested (including search words in it), browser or program name and other request headers. For a paid web request, the headers include the signed payment</td>
+<td>Every request</td>
+<td>Running the service, finding faults, preventing abuse</td>
+<td>Up to 7 days</td>
+</tr>
+<tr>
+<td><strong>IP address for the speed limit</strong></td>
+<td>Every request except opening the payment page</td>
+<td>Limiting requests to 60 a minute</td>
+<td>Only for counting, about a minute</td>
+</tr>
+<tr>
+<td><strong>Tool requests:</strong> search words, filters and vehicle IDs sent through MCP</td>
+<td>When a tool is used</td>
+<td>Answering the request</td>
+<td>Not stored by us. If a request fails, part of it may appear in an error log, for up to 7 days</td>
+</tr>
+<tr>
+<td><strong>Payment record:</strong> public wallet address, time, product and level, amount, result, reason if it failed, transaction ID, and whether MCP or a web address was used</td>
+<td>When a signed payment is submitted, whether or not it succeeds</td>
+<td>Delivering purchases, accounting, checking complaints and refunds, preventing fraud</td>
+<td>Paid: 5 years. Refused or failed: 12 months. Then deleted automatically; backups may keep them for up to 7 more days</td>
+</tr>
+<tr>
+<td><strong>Payment authorisation:</strong> wallet address, amount, receiver, validity time and signature</td>
+<td>When you pay</td>
+<td>Checking and sending the payment to the Base network</td>
+<td>Not kept in our payment record. See the first row for web requests</td>
+</tr>
+<tr>
+<td><strong>E-mails you send us</strong></td>
+<td>When you contact us</td>
+<td>Answering you</td>
+<td>As long as needed to deal with your request and meet legal obligations</td>
+</tr>
+</tbody>
+</table></div>
+<p>The payment record does not say which vehicles you looked up. We keep our own record because the blockchain shows only the transfer: not what was bought, whether the data was delivered, or payments that were refused.</p>
+<p>We never receive your private key or recovery phrase. A wallet address alone usually does not tell us who you are, but it can be personal data, so we treat it as such.</p>
+<p>Please do not put personal information in search words. The service does not need any.</p>
+<h2 id="3-the-payment-page">3. The payment page</h2>
+<p>The page at <code>/pay</code> sets no cookies and loads no analytics. When you click to pay, it asks your wallet for your address and USDC balance. The balance is checked in your browser and is not sent to us. We receive your address and signature only when you sign a payment.</p>
+<h2 id="4-legal-bases-gdpr-and-uk-gdpr">4. Legal bases (GDPR and UK GDPR)</h2>
+<ul>
+<li><strong>Contract</strong> (Art. 6(1)(b)): answering your requests, processing payments and delivering what you bought.</li>
+<li><strong>Legitimate interests</strong> (Art. 6(1)(f)): keeping the service secure, limiting abuse, finding faults and preventing payment fraud.</li>
+<li><strong>Legal obligation</strong> (Art. 6(1)(c)): keeping accounting records and responding to privacy requests.</li>
+</ul>
+<p>You are not required by law to give us any data, but without the technical data and, for purchases, the payment data, the service cannot work. We make no automated decisions with legal or similarly significant effects about you.</p>
+<h2 id="5-who-receives-data">5. Who receives data</h2>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Recipient</th>
+<th>Role</th>
+<th>Data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cloudflare</strong></td>
+<td>Hosts the service, its logs and the payment records</td>
+<td>All data in section 2 except e-mails</td>
+</tr>
+<tr>
+<td><strong>Turso</strong></td>
+<td>Hosts the vehicle database (EU, Frankfurt)</td>
+<td>Search words, filters and vehicle IDs, without your IP address or wallet address</td>
+</tr>
+<tr>
+<td><strong>Base network and its access providers</strong> (currently Base, PublicNode and 1RPC)</td>
+<td>Check and carry out payments</td>
+<td>Wallet address and payment authorisation. Our server contacts them, so they do not get your IP address from us</td>
+</tr>
+<tr>
+<td><strong>Google (Gmail)</strong></td>
+<td>Our e-mail</td>
+<td>E-mails you send us</td>
+</tr>
+</tbody>
+</table></div>
+<p>We may also disclose data if the law requires it. We do not sell data or share it for advertising.</p>
+<h2 id="6-services-we-do-not-control">6. Services we do not control</h2>
+<ul>
+<li><strong>Your AI assistant</strong> (such as Claude, ChatGPT, Gemini or Grok) processes your conversation under its own privacy policy. It decides what it sends to our tools and receives our answers. When it calls us, the IP address we see is often the assistant provider's, not yours.</li>
+<li><strong>Your wallet</strong> (such as MetaMask or Coinbase Wallet) and block explorers have their own privacy policies.</li>
+<li><strong>The Base blockchain</strong> is public. Your wallet address, our address, the amount and the time of each payment can be seen by anyone and cannot be changed or erased.</li>
+</ul>
+<h2 id="7-international-transfers">7. International transfers</h2>
+<p>The vehicle database is hosted in Germany and the payment records in Eastern Europe. Cloudflare works worldwide, so requests may be handled and logs stored outside the EEA, including in the USA. Cloudflare's data processing agreement provides safeguards such as the EU Standard Contractual Clauses and the EU-US Data Privacy Framework. Blockchain data is copied to computers all over the world.</p>
+<h2 id="8-security">8. Security</h2>
+<p>Connections are encrypted (HTTPS). Payment records are available only to us, behind a private key. Our server uses read-only access to the vehicle database. No method of storage or transmission is completely secure.</p>
+<h2 id="9-your-rights">9. Your rights</h2>
+<p><strong>EEA, UK and Switzerland.</strong> You may ask for access, correction, erasure, restriction and portability of your data, and object to processing based on legitimate interests. You may complain to the Latvian supervisory authority, <em>Datu valsts inspekcija</em> (dvi.gov.lv), or to your local authority.</p>
+<p><strong>United States.</strong> Depending on your state, you may have the right to access, correct or delete your data. We do not sell it or use it for targeted advertising.</p>
+<p>E-mail <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a>. Because we have no accounts, tell us the wallet address or transaction concerned. We may ask you to prove that the wallet is yours, for example by signing a short message. <strong>Never send us a private key or recovery phrase.</strong> We answer within one month.</p>
+<p>We cannot erase data from the blockchain, and we must keep records that the law requires.</p>
+<h2 id="10-children">10. Children</h2>
+<p>The service is not directed at children, and payments are for people aged 18 or over. We do not knowingly collect data from children under 13. If you believe a child has used the service, contact us.</p>
+<h2 id="11-changes">11. Changes</h2>
+<p>If we change this policy, we will update the date above. We will describe important changes on the documentation page before they take effect.</p>
+<h2 id="12-contact">12. Contact</h2>
+<p>EmberNest Labs, <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></p>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/ev-database/">EV Database documentation</a>
+        <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Database privacy</a>
+        <a href="/PRIVACY_POLICY_1.0.html">Apps privacy</a>
+      </nav>
+      <p class="footer__copy">© 2026 EmberNest Labs</p>
+    </div>
+  </footer>
+</body>
+</html>

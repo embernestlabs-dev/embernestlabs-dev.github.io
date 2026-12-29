@@ -1,0 +1,125 @@
+# EmberNest Labs – full site content
+
+> Innovate. Create. Discover. Independent studio building fast, polished Android games and apps. Website: https://embernestlabs-dev.github.io/
+
+Last updated: 2026-12-29. Structured version: https://embernestlabs-dev.github.io/apps.json
+
+## About
+
+EmberNest Labs builds powerful, high-performance apps and games designed to spark creativity and simplify your digital life. Priorities: performance first (quick starts, small downloads), offline-friendly design with no account needed, and fair monetisation where rewarded ads are always optional.
+
+## Games
+
+### InterStellar Odyssey: Idle TD
+
+- Status: Available
+- Genres: Strategy, Idle, Tower Defense
+- Language: en
+- Platform: Android
+- Price: Free; banner ad, optional reward videos, optional in-app purchases and subscriptions
+- Google Play: https://play.google.com/store/apps/details?id=com.embernest.interstellarodyssey
+- More: https://embernestlabs-dev.github.io/#games
+
+Mine planets, build turrets and defend your base against waves of space bugs.
+
+A relaxed idle mining game joined with hands-on tower defense in a colorful 3D galaxy. Your fleet mines for up to 8 hours while the game is closed. Sectors of 12 waves with Laser, Gatling, Bomb and Utility turrets, ten star systems with bosses, six captains, research, salvage runs, daily missions, seasons and a weekly boss. One-handed portrait play, no account needed.
+
+### Lanternhold: Idle Tower Defense
+
+- Status: Coming soon
+- Genres: Idle, Strategy, Tower Defense
+- Language: en
+- Platform: Android
+- Price: Free; ads and optional in-app purchases, Remove Ads available
+- More: https://embernestlabs-dev.github.io/#games
+
+One lantern still burns in a hall full of monsters. Keep it lit.
+
+An idle tower defense game with a gothic lighthouse at its heart. The lantern fires on its own, floor after floor; you choose upgrades, abilities and targets. 12 upgrades, 3 abilities (Flare Barrage, Tide Lock, Stone Ward), 7 lantern shapes, 5 halls, guardians and bosses, an endless climb, Rekindle with Embers, Commander talents, 8 relics, run challenges, daily quests, weekly events and a 30-day season. Plays offline, no account needed.
+
+### Krustvārdu mīklas un Sudoku (Latvian Crosswords and Sudoku)
+
+- Status: Available
+- Genres: Word, Puzzle
+- Language: lv
+- Platform: Android
+- Price: Free; ads and optional in-app purchases
+- Google Play: https://play.google.com/store/apps/details?id=com.embernest.krustvardi
+- More: https://embernestlabs-dev.github.io/#games
+
+Latvian crossword puzzles, Sudoku and Wordoku – a new challenge every day.
+
+A puzzle game in Latvian with real words and definitions, playable offline. Daily 5x5 Mini with streaks, classic crosswords 9x9 to 13x13 in four difficulties, a Language Forest mode for diacritics, Sudoku and Wordoku from 4x4 to 12x12, built-in Latvian keyboard, hints and an optional VIP tier.
+
+## Apps
+
+### EV Atlas – Ultimate EV Guide
+
+- Status: Available
+- Genres: Auto & Vehicles
+- Language: en
+- Platform: Android
+- Price: Free
+- Google Play: https://play.google.com/store/apps/details?id=com.embernestlabs.evatlas
+- More: https://embernestlabs-dev.github.io/#apps
+
+Explore hundreds of EVs, calculate battery health and compare real-world specs.
+
+Electric vehicle companion powered by the EV Atlas Database: real-world range, efficiency (Wh/km), V2X capabilities (V2L, V2G, V2H), NCAP safety ratings, a battery State of Health calculator, EV myths vs. facts, smart search and filters.
+
+### MultiCalc All-In-One Calc
+
+- Status: Available
+- Genres: Finance, Utilities
+- Language: en
+- Platform: Android
+- Price: Free
+- Google Play: https://play.google.com/store/apps/details?id=com.embernest.multicalc
+- More: https://embernestlabs-dev.github.io/#apps
+
+46 calculators across 6 categories for finance, health, EV, cooking and daily life.
+
+Currency and crypto conversion, loans and mortgages, compound interest, BMI/BMR and body fat, sleep cycles, pregnancy and cycle tracking, EV State of Health, charging time, range and cost, fuel consumption, cooking and home calculators. Quick search, favourites and saved results.
+
+### Latviešu skaidrojošā vārdnīca (Latvian Explanatory Dictionary)
+
+- Status: Available
+- Genres: Education, Reference
+- Language: lv
+- Platform: Android
+- Price: Free; ads, optional one-time ad removal
+- Google Play: https://play.google.com/store/apps/details?id=com.embernest.latviesuvardnica
+- More: https://embernestlabs-dev.github.io/#apps
+
+Pocket Latvian dictionary with 300,000+ definitions.
+
+Over 300,000 Latvian words with explanations, predictive search for full and partial words, a random Learn New Words feature, an A–Ž alphabetical browser and an eye-friendly design. Ad-free by one-time purchase or for a day via one reward video.
+
+## Developer tools
+
+### EV Atlas - Electric Vehicle database
+
+- Status: Available
+- Genres: Developer tools, AI, MCP, Electric vehicles
+- Language: en
+- Platform: MCP server and HTTP API
+- Price: Free search; paid lookups from 0.022 USDC per call (USDC on Base)
+- Documentation: https://embernestlabs-dev.github.io/ev-database/
+- MCP endpoint: https://ev-mcp.evatlas.workers.dev/ev
+- Web API: https://ev-mcp.evatlas.workers.dev/api
+- Buy data by hand: https://ev-mcp.evatlas.workers.dev/pay
+- Privacy policy: https://embernestlabs-dev.github.io/EV_DATABASE_PRIVACY_POLICY.html
+- More: https://embernestlabs-dev.github.io/#ev-mcp
+
+MCP server and web API giving AI assistants and programs structured specs for 1,500+ electric vehicles from 79 makes.
+
+Battery, real-world range, charging, performance, dimensions, towing, safety ratings, V2L/V2H/V2G support and prices (DE, NL, UK). Works with Claude, ChatGPT, Gemini, Grok, Mistral, Perplexity, Copilot Studio, Claude Code, Cursor and VS Code. Tools: search_models and describe_fields (free); get_vehicle_full_specs, compare_vehicles and query_ev_segment (paid per call in USDC on Base, from 0.022 USDC, levels L1 Basic, L2 Technical, L3 Pro). No account or subscription. All tools are read-only. Limit: 60 requests a minute per IP.
+
+## Contact
+
+Use the contact form at https://embernestlabs-dev.github.io/#contact. Required fields: your email, subject, description. The form is protected by hCaptcha, so a person must complete the captcha and press Send; agents may prefill the fields.
+
+## Links
+
+- Google Play developer page: https://play.google.com/store/apps/dev?id=5262416106287431548
+- Privacy policy: https://embernestlabs-dev.github.io/PRIVACY_POLICY_1.0.html

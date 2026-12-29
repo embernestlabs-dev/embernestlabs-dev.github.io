@@ -30,6 +30,9 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/logo-192.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <!-- For AI agents and LLMs -->
+  <link rel="alternate" type="application/json" href="/apps.json" title="EmberNest Labs product catalog">
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-friendly site summary">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -191,7 +194,7 @@
           <p>Idle strategy and brain-teasing puzzles, made to fit a few spare minutes or a long evening.</p>
         </header>
 
-        <article class="showcase reveal" aria-labelledby="iso-title">
+        <article class="showcase reveal" aria-labelledby="iso-title" data-product-id="com.embernest.interstellarodyssey">
           <div class="showcase__body">
             <img class="card__icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphbvh7WHlnMC7iMTzFppm1slMQ_nbif8xwYZdpjL_e0tqX3nWeIcT9XhXIZgQeq9NHgXKw1DBXDqhANCAf6UqB-0mtpIscQ=s192"
                  width="96" height="96" loading="lazy" alt="InterStellar Odyssey: Idle TD app icon">
@@ -217,7 +220,7 @@
         </article>
 
         <!-- Lanternhold teaser -->
-        <article class="teaser reveal" aria-labelledby="lh-title">
+        <article class="teaser reveal" aria-labelledby="lh-title" data-product-id="lanternhold">
           <div class="teaser__art">
             <img src="/assets/img/lanternhold-key-art.webp" width="540" height="1200" loading="lazy"
                  alt="Lanternhold key art: a glowing lantern atop a stone lighthouse holding back monsters in the dark">
@@ -252,7 +255,7 @@
         </article>
 
         <div class="grid grid--games">
-          <article class="card reveal">
+          <article class="card reveal" data-product-id="com.embernest.krustvardi">
             <img class="card__icon" src="https://play-lh.googleusercontent.com/vn-S2RgW-gWxDW4OSn2R_HQNKc-WpuU3VZCAS2LYZ40CheYPR_coSvBQkLQVom_B2qLK1T9H2UYfUJBC61Sj=s192"
                  width="96" height="96" loading="lazy" alt="Krustvārdu mīklas un Sudoku app icon">
             <div class="card__meta"><span class="badge">Word · Puzzle</span><span class="badge badge--live">Available</span></div>
@@ -284,7 +287,7 @@
           <p>Useful, fast and focused: from electric vehicle data to calculators and language.</p>
         </header>
         <div class="grid grid--apps">
-          <article class="card reveal">
+          <article class="card reveal" data-product-id="com.embernestlabs.evatlas">
             <img class="card__icon" src="https://play-lh.googleusercontent.com/popPcLPRCchD7dKZngkV40e9Rbm_ny13gretXmpXFSVxwZKE6A5GLlzh-aH6E12CIIhtJNZHXhM3V58sdKEzaA=s192"
                  width="96" height="96" loading="lazy" alt="EV Atlas app icon">
             <div class="card__meta"><span class="badge">Auto &amp; Vehicles</span></div>
@@ -298,7 +301,7 @@
             </ul>
             <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.embernestlabs.evatlas" target="_blank" rel="noopener">Get it on Google Play</a>
           </article>
-          <article class="card reveal">
+          <article class="card reveal" data-product-id="com.embernest.multicalc">
             <img class="card__icon" src="https://play-lh.googleusercontent.com/7Ksi5A4fxMsZ54WO567sklr3sxQ4XsYS1sBPCexR_sIgqwZFeP0_LA4MJkwBaw06b3469lam76nJnjy79AY7Mw=s192"
                  width="96" height="96" loading="lazy" alt="MultiCalc All-In-One Calc app icon">
             <div class="card__meta"><span class="badge">Finance · Utilities</span></div>
@@ -312,7 +315,7 @@
             </ul>
             <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.embernest.multicalc" target="_blank" rel="noopener">Get it on Google Play</a>
           </article>
-          <article class="card reveal">
+          <article class="card reveal" data-product-id="com.embernest.latviesuvardnica">
             <img class="card__icon" src="https://play-lh.googleusercontent.com/s2F_l6odhxZQx4R-rT6DqQR9bh1iH4thBTov2OgIO0H2zL93-CXyqS5vBJ--WcTfO5Q6XbZ_h0cT2RXLDBSVaw=s192"
                  width="96" height="96" loading="lazy" alt="Latviešu skaidrojošā vārdnīca app icon">
             <div class="card__meta"><span class="badge">Education</span></div>
@@ -338,7 +341,7 @@
           <h2>EV Atlas - Electric Vehicle database</h2>
           <p>The data behind EV Atlas, made available to AI assistants through the Model Context Protocol.</p>
         </header>
-        <div class="mcp reveal">
+        <div class="mcp reveal" data-product-id="ev-database-mcp">
           <div class="mcp__copy">
             <span class="badge badge--live">Live</span>
             <h3>Ask your AI assistant about electric cars</h3>
@@ -447,5 +450,6 @@
   <script src="https://web3forms.com/client/script.js" async defer></script>
   <script src="/assets/js/main.js" defer></script>
   <script type="module" src="/assets/js/analytics.js"></script>
+  <script src="/assets/js/webmcp.js" defer></script>
 </body>
 </html>

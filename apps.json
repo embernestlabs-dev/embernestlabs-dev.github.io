@@ -1,0 +1,150 @@
+{
+  "$comment": "Machine-readable catalog of EmberNest Labs games and apps. Used by AI agents and by the WebMCP tools on https://embernestlabs-dev.github.io/",
+  "developer": {
+    "name": "EmberNest Labs",
+    "website": "https://embernestlabs-dev.github.io/",
+    "google_play": "https://play.google.com/store/apps/dev?id=5262416106287431548",
+    "contact": "https://embernestlabs-dev.github.io/#contact",
+    "privacy_policy": "https://embernestlabs-dev.github.io/PRIVACY_POLICY_1.0.html",
+    "tagline": "Innovate. Create. Discover."
+  },
+  "updated": "2026-12-29",
+  "items": [
+    {
+      "id": "com.embernest.interstellarodyssey",
+      "type": "game",
+      "status": "available",
+      "name": "InterStellar Odyssey: Idle TD",
+      "genres": [
+        "Strategy",
+        "Idle",
+        "Tower Defense"
+      ],
+      "language": "en",
+      "summary": "Mine planets, build turrets and defend your base against waves of space bugs.",
+      "description": "A relaxed idle mining game joined with hands-on tower defense in a colorful 3D galaxy. Your fleet mines for up to 8 hours while the game is closed. Sectors of 12 waves with Laser, Gatling, Bomb and Utility turrets, ten star systems with bosses, six captains, research, salvage runs, daily missions, seasons and a weekly boss. One-handed portrait play, no account needed.",
+      "monetization": "Free; banner ad, optional reward videos, optional in-app purchases and subscriptions",
+      "platform": "Android",
+      "google_play": "https://play.google.com/store/apps/details?id=com.embernest.interstellarodyssey",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbvh7WHlnMC7iMTzFppm1slMQ_nbif8xwYZdpjL_e0tqX3nWeIcT9XhXIZgQeq9NHgXKw1DBXDqhANCAf6UqB-0mtpIscQ=s192",
+      "page_anchor": "https://embernestlabs-dev.github.io/#games"
+    },
+    {
+      "id": "lanternhold",
+      "type": "game",
+      "status": "coming_soon",
+      "name": "Lanternhold: Idle Tower Defense",
+      "genres": [
+        "Idle",
+        "Strategy",
+        "Tower Defense"
+      ],
+      "language": "en",
+      "summary": "One lantern still burns in a hall full of monsters. Keep it lit.",
+      "description": "An idle tower defense game with a gothic lighthouse at its heart. The lantern fires on its own, floor after floor; you choose upgrades, abilities and targets. 12 upgrades, 3 abilities (Flare Barrage, Tide Lock, Stone Ward), 7 lantern shapes, 5 halls, guardians and bosses, an endless climb, Rekindle with Embers, Commander talents, 8 relics, run challenges, daily quests, weekly events and a 30-day season. Plays offline, no account needed.",
+      "monetization": "Free; ads and optional in-app purchases, Remove Ads available",
+      "platform": "Android",
+      "google_play": null,
+      "icon": "https://embernestlabs-dev.github.io/assets/img/lanternhold-key-art.jpg",
+      "page_anchor": "https://embernestlabs-dev.github.io/#games"
+    },
+    {
+      "id": "com.embernest.krustvardi",
+      "type": "game",
+      "status": "available",
+      "name": "Krustvārdu mīklas un Sudoku",
+      "name_en": "Latvian Crosswords and Sudoku",
+      "genres": [
+        "Word",
+        "Puzzle"
+      ],
+      "language": "lv",
+      "summary": "Latvian crossword puzzles, Sudoku and Wordoku – a new challenge every day.",
+      "description": "A puzzle game in Latvian with real words and definitions, playable offline. Daily 5x5 Mini with streaks, classic crosswords 9x9 to 13x13 in four difficulties, a Language Forest mode for diacritics, Sudoku and Wordoku from 4x4 to 12x12, built-in Latvian keyboard, hints and an optional VIP tier.",
+      "monetization": "Free; ads and optional in-app purchases",
+      "platform": "Android",
+      "google_play": "https://play.google.com/store/apps/details?id=com.embernest.krustvardi",
+      "icon": "https://play-lh.googleusercontent.com/vn-S2RgW-gWxDW4OSn2R_HQNKc-WpuU3VZCAS2LYZ40CheYPR_coSvBQkLQVom_B2qLK1T9H2UYfUJBC61Sj=s192",
+      "page_anchor": "https://embernestlabs-dev.github.io/#games"
+    },
+    {
+      "id": "com.embernestlabs.evatlas",
+      "type": "app",
+      "status": "available",
+      "name": "EV Atlas – Ultimate EV Guide",
+      "genres": [
+        "Auto & Vehicles"
+      ],
+      "language": "en",
+      "summary": "Explore hundreds of EVs, calculate battery health and compare real-world specs.",
+      "description": "Electric vehicle companion powered by the EV Atlas Database: real-world range, efficiency (Wh/km), V2X capabilities (V2L, V2G, V2H), NCAP safety ratings, a battery State of Health calculator, EV myths vs. facts, smart search and filters.",
+      "monetization": "Free",
+      "platform": "Android",
+      "google_play": "https://play.google.com/store/apps/details?id=com.embernestlabs.evatlas",
+      "icon": "https://play-lh.googleusercontent.com/popPcLPRCchD7dKZngkV40e9Rbm_ny13gretXmpXFSVxwZKE6A5GLlzh-aH6E12CIIhtJNZHXhM3V58sdKEzaA=s192",
+      "page_anchor": "https://embernestlabs-dev.github.io/#apps"
+    },
+    {
+      "id": "com.embernest.multicalc",
+      "type": "app",
+      "status": "available",
+      "name": "MultiCalc All-In-One Calc",
+      "genres": [
+        "Finance",
+        "Utilities"
+      ],
+      "language": "en",
+      "summary": "46 calculators across 6 categories for finance, health, EV, cooking and daily life.",
+      "description": "Currency and crypto conversion, loans and mortgages, compound interest, BMI/BMR and body fat, sleep cycles, pregnancy and cycle tracking, EV State of Health, charging time, range and cost, fuel consumption, cooking and home calculators. Quick search, favourites and saved results.",
+      "monetization": "Free",
+      "platform": "Android",
+      "google_play": "https://play.google.com/store/apps/details?id=com.embernest.multicalc",
+      "icon": "https://play-lh.googleusercontent.com/7Ksi5A4fxMsZ54WO567sklr3sxQ4XsYS1sBPCexR_sIgqwZFeP0_LA4MJkwBaw06b3469lam76nJnjy79AY7Mw=s192",
+      "page_anchor": "https://embernestlabs-dev.github.io/#apps"
+    },
+    {
+      "id": "com.embernest.latviesuvardnica",
+      "type": "app",
+      "status": "available",
+      "name": "Latviešu skaidrojošā vārdnīca",
+      "name_en": "Latvian Explanatory Dictionary",
+      "genres": [
+        "Education",
+        "Reference"
+      ],
+      "language": "lv",
+      "summary": "Pocket Latvian dictionary with 300,000+ definitions.",
+      "description": "Over 300,000 Latvian words with explanations, predictive search for full and partial words, a random Learn New Words feature, an A–Ž alphabetical browser and an eye-friendly design. Ad-free by one-time purchase or for a day via one reward video.",
+      "monetization": "Free; ads, optional one-time ad removal",
+      "platform": "Android",
+      "google_play": "https://play.google.com/store/apps/details?id=com.embernest.latviesuvardnica",
+      "icon": "https://play-lh.googleusercontent.com/s2F_l6odhxZQx4R-rT6DqQR9bh1iH4thBTov2OgIO0H2zL93-CXyqS5vBJ--WcTfO5Q6XbZ_h0cT2RXLDBSVaw=s192",
+      "page_anchor": "https://embernestlabs-dev.github.io/#apps"
+    },
+    {
+      "id": "ev-database-mcp",
+      "type": "developer_tool",
+      "status": "available",
+      "name": "EV Atlas - Electric Vehicle database",
+      "genres": [
+        "Developer tools",
+        "AI",
+        "MCP",
+        "Electric vehicles"
+      ],
+      "language": "en",
+      "summary": "MCP server and web API giving AI assistants and programs structured specs for 1,500+ electric vehicles from 79 makes.",
+      "description": "Battery, real-world range, charging, performance, dimensions, towing, safety ratings, V2L/V2H/V2G support and prices (DE, NL, UK). Works with Claude, ChatGPT, Gemini, Grok, Mistral, Perplexity, Copilot Studio, Claude Code, Cursor and VS Code. Tools: search_models and describe_fields (free); get_vehicle_full_specs, compare_vehicles and query_ev_segment (paid per call in USDC on Base, from 0.022 USDC, levels L1 Basic, L2 Technical, L3 Pro). No account or subscription. All tools are read-only. Limit: 60 requests a minute per IP.",
+      "monetization": "Free search; paid lookups from 0.022 USDC per call (USDC on Base)",
+      "platform": "MCP server and HTTP API",
+      "google_play": null,
+      "icon": null,
+      "page_anchor": "https://embernestlabs-dev.github.io/#ev-mcp",
+      "mcp_endpoint": "https://ev-mcp.evatlas.workers.dev/ev",
+      "api_base": "https://ev-mcp.evatlas.workers.dev/api",
+      "payment_page": "https://ev-mcp.evatlas.workers.dev/pay",
+      "documentation": "https://embernestlabs-dev.github.io/ev-database/",
+      "privacy_policy": "https://embernestlabs-dev.github.io/EV_DATABASE_PRIVACY_POLICY.html"
+    }
+  ]
+}

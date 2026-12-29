@@ -1,0 +1,35 @@
+# EmberNest Labs
+
+> EmberNest Labs is an independent studio building Android games and apps. Games: InterStellar Odyssey: Idle TD (space idle tower defense, available), Lanternhold: Idle Tower Defense (gothic idle TD, coming soon) and Krustvārdu mīklas un Sudoku (Latvian crosswords & Sudoku). Apps: EV Atlas (electric vehicle database), MultiCalc (46 calculators) and Latviešu skaidrojošā vārdnīca (Latvian dictionary). For developers and AI: EV Atlas - Electric Vehicle database, an MCP server and web API with specs for 1,500+ electric vehicles.
+
+All apps are free on Google Play (Android). Most work offline and need no account. The website is a single page; agents visiting it in a browser that supports WebMCP can call the tools `list_products`, `get_product`, `show_section` and `prefill_contact_form` (a human must still pass the captcha and press Send).
+
+## Catalog
+
+- [Machine-readable catalog (JSON)](https://embernestlabs-dev.github.io/apps.json): every game, app and tool with id, status, genres, description and Google Play link
+- [Full text for LLMs](https://embernestlabs-dev.github.io/llms-full.txt): all page content as plain Markdown
+
+## Games
+
+- [InterStellar Odyssey: Idle TD](https://play.google.com/store/apps/details?id=com.embernest.interstellarodyssey): mine planets, build turrets, defend your base against space bugs. Available.
+- [Lanternhold: Idle Tower Defense](https://embernestlabs-dev.github.io/#games): keep a gothic lighthouse lantern lit against endless monster floors. Coming soon.
+- [Krustvārdu mīklas un Sudoku](https://play.google.com/store/apps/details?id=com.embernest.krustvardi): Latvian crosswords, Sudoku and Wordoku, daily puzzle, offline. Available.
+
+## Apps
+
+- [EV Atlas – Ultimate EV Guide](https://play.google.com/store/apps/details?id=com.embernestlabs.evatlas): EV specs, real-world range, battery health calculator.
+- [MultiCalc All-In-One Calc](https://play.google.com/store/apps/details?id=com.embernest.multicalc): 46 calculators for finance, health, EV, cooking and daily life.
+- [Latviešu skaidrojošā vārdnīca](https://play.google.com/store/apps/details?id=com.embernest.latviesuvardnica): Latvian dictionary with 300,000+ definitions.
+
+## Developer tools
+
+- [EV Atlas - Electric Vehicle database (documentation)](https://embernestlabs-dev.github.io/ev-database/): MCP server and web API with battery, range, charging, safety and V2X data for 1,500+ EVs. Free search; paid lookups from 0.022 USDC per call (USDC on Base). Live.
+- MCP endpoint: https://ev-mcp.evatlas.workers.dev/ev
+- Web API: https://ev-mcp.evatlas.workers.dev/api (free: /api/search, /api/fields)
+- [EV Database privacy policy](https://embernestlabs-dev.github.io/EV_DATABASE_PRIVACY_POLICY.html)
+
+## Contact & policies
+
+- [Contact form](https://embernestlabs-dev.github.io/#contact): email, subject and description required; protected by hCaptcha
+- [Privacy policy](https://embernestlabs-dev.github.io/PRIVACY_POLICY_1.0.html)
+- [All apps on Google Play](https://play.google.com/store/apps/dev?id=5262416106287431548)

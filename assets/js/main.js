@@ -8,7 +8,30 @@
 
   // Sticky nav background
   const nav = document.querySelector(".nav");
-  const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 20);
+  const toTop = document.querySelector(".to-top");
+  const onScroll = () => {
+    nav.classList.toggle("is-scrolled", window.scrollY > 20);
+    if (toTop) toTop.classList.toggle("is-visible", window.scrollY > window.innerHeight * 0.8);
+  };
+  if (toTop) toTop.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    history.replaceState(null, "", location.pathname + location.search);
+    document.querySelector(".brand").focus({ preventScroll: true });
+  });
+
+  // Keep the button above the cookie banner while the banner is open
+  const consent = document.getElementById("consent");
+  if (toTop && consent) {
+    const place = () => {
+      const open = !consent.hidden && window.innerWidth < 980;
+      toTop.style.bottom = open ? `${consent.offsetHeight + 36}px` : "";
+    };
+    new MutationObserver(place).observe(consent, { attributes: true, attributeFilter: ["hidden"] });
+    if ("ResizeObserver" in window) new ResizeObserver(place).observe(consent);
+    window.addEventListener("resize", place);
+    place();
+  }
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 

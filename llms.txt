@@ -26,6 +26,7 @@ All apps are free on Google Play (Android). Most work offline and need no accoun
 - [EV Atlas - Electric Vehicle database (documentation)](https://embernestlabs-dev.github.io/ev-database/): MCP server and web API with battery, range, charging, safety and V2X data for 1,500+ EVs. Free search; paid lookups from 0.022 USDC per call (USDC on Base). Live.
 - MCP endpoint: https://ev-mcp.evatlas.workers.dev/ev
 - Web API: https://ev-mcp.evatlas.workers.dev/api (free: /api/search, /api/fields)
+- MCP endpoint with a prepaid balance (OAuth sign-in): https://ev-mcp.evatlas.workers.dev/app, top up at https://ev-mcp.evatlas.workers.dev/topup
 - [EV Database privacy policy](https://embernestlabs-dev.github.io/EV_DATABASE_PRIVACY_POLICY.html)
 
 ## Contact & policies

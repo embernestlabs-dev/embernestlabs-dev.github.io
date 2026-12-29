@@ -34,10 +34,10 @@
 <p><strong>Last updated:</strong> 29 December 2026</p>
 <p><strong>Service provider / data controller:</strong> EmberNest Labs ("we", "us")</p>
 <p><strong>Contact for privacy questions:</strong> <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></p>
-<p>This policy covers the service EV Atlas - Electric Vehicle database: the MCP server, the web addresses and the payment page at <code>ev-mcp.evatlas.workers.dev</code>. The EV Atlas Android app and our other apps and games have their own <a href="/PRIVACY_POLICY_1.0.html">Privacy Policy</a>.</p>
+<p>This policy covers the service EV Atlas - Electric Vehicle database: the MCP server, the web addresses, the payment page and the prepaid balance at <code>ev-mcp.evatlas.workers.dev</code>. The EV Atlas Android app and our other apps and games have their own <a href="/PRIVACY_POLICY_1.0.html">Privacy Policy</a>.</p>
 <h2 id="1-short-summary">1. Short summary</h2>
 <ul>
-<li>You need no account. We do not ask for your name, e-mail address or bank details.</li>
+<li>You need no account with a name or e-mail address. If you use a prepaid balance, it is linked to an access key and to the wallet that paid. We do not ask for your name, e-mail address or bank details.</li>
 <li>We do not receive your conversation with an AI assistant, only the request it sends to our tools.</li>
 <li>We keep technical request logs for up to 7 days to run and protect the service.</li>
 <li>If you try to pay, we record your public wallet address and the payment details.</li>
@@ -86,6 +86,42 @@
 <td>Not kept in our payment record. See the first row for web requests</td>
 </tr>
 <tr>
+<td><strong>Prepaid balance:</strong> a fingerprint of your access key (not the key), the wallet that made the first top-up, balance, daily limit, and creation time</td>
+<td>When you top up</td>
+<td>Running your balance, replacing a lost key, refunds</td>
+<td>While the balance exists. Empty balances without records are deleted after 5 years</td>
+</tr>
+<tr>
+<td><strong>Balance movements:</strong> time, product and level, amount, transaction ID, and a fingerprint of the question so that a repeat is free</td>
+<td>When you top up or buy</td>
+<td>Your history, accounting, complaints</td>
+<td>5 years</td>
+</tr>
+<tr>
+<td><strong>Unfinished top-ups:</strong> wallet address, amount, time, payment number</td>
+<td>When you pay</td>
+<td>Finding a payment that was interrupted</td>
+<td>Finished: 5 years. Never paid: 12 months</td>
+</tr>
+<tr>
+<td><strong>Monthly top-ups:</strong> wallet address, amount, dates, status and your signatures for the coming payments</td>
+<td>When you choose monthly top-ups</td>
+<td>Collecting each payment on its date</td>
+<td>Signatures: until the payment is collected, skipped or cancelled. The rest: 5 years</td>
+</tr>
+<tr>
+<td><strong>Sign-ins of AI apps:</strong> app name, its return address, and encrypted or fingerprinted access tokens</td>
+<td>When you connect an AI app</td>
+<td>Keeping the app connected</td>
+<td>Until you replace the key or the app is not used for about 90 days</td>
+</tr>
+<tr>
+<td><strong>Withdrawals and refunds:</strong> wallet address, amount, time and reference</td>
+<td>When you withdraw from the contract</td>
+<td>Sending and proving the refund</td>
+<td>5 years after the refund</td>
+</tr>
+<tr>
 <td><strong>E-mails you send us</strong></td>
 <td>When you contact us</td>
 <td>Answering you</td>
@@ -93,11 +129,12 @@
 </tr>
 </tbody>
 </table></div>
-<p>The payment record does not say which vehicles you looked up. We keep our own record because the blockchain shows only the transfer: not what was bought, whether the data was delivered, or payments that were refused.</p>
+<p>Our records do not list which vehicles you looked up. For prepaid purchases we keep a fingerprint of the question, which we use only to recognise a repeat. We keep our own record because the blockchain shows only the transfer: not what was bought, whether the data was delivered, or payments that were refused.</p>
 <p>We never receive your private key or recovery phrase. A wallet address alone usually does not tell us who you are, but it can be personal data, so we treat it as such.</p>
 <p>Please do not put personal information in search words. The service does not need any.</p>
-<h2 id="3-the-payment-page">3. The payment page</h2>
+<h2 id="3-the-payment-and-top-up-pages">3. The payment and top-up pages</h2>
 <p>The page at <code>/pay</code> sets no cookies and loads no analytics. When you click to pay, it asks your wallet for your address and USDC balance. The balance is checked in your browser and is not sent to us. We receive your address and signature only when you sign a payment.</p>
+<p>The page at <code>/topup</code> makes your access key in your browser. The key is sent to us when you use it, but we store only its fingerprint. The sign-in page sets one short-lived cookie that protects the form. It is not used for tracking.</p>
 <h2 id="4-legal-bases-gdpr-and-uk-gdpr">4. Legal bases (GDPR and UK GDPR)</h2>
 <ul>
 <li><strong>Contract</strong> (Art. 6(1)(b)): answering your requests, processing payments and delivering what you bought.</li>
@@ -117,7 +154,7 @@
 <tbody>
 <tr>
 <td><strong>Cloudflare</strong></td>
-<td>Hosts the service, its logs and the payment records</td>
+<td>Hosts the service, its logs, the payment records, the prepaid balances and the sign-ins</td>
 <td>All data in section 2 except e-mails</td>
 </tr>
 <tr>
@@ -147,11 +184,11 @@
 <h2 id="7-international-transfers">7. International transfers</h2>
 <p>The vehicle database is hosted in Germany and the payment records in Eastern Europe. Cloudflare works worldwide, so requests may be handled and logs stored outside the EEA, including in the USA. Cloudflare's data processing agreement provides safeguards such as the EU Standard Contractual Clauses and the EU-US Data Privacy Framework. Blockchain data is copied to computers all over the world.</p>
 <h2 id="8-security">8. Security</h2>
-<p>Connections are encrypted (HTTPS). Payment records are available only to us, behind a private key. Our server uses read-only access to the vehicle database. No method of storage or transmission is completely secure.</p>
+<p>Connections are encrypted (HTTPS). Payment records are available only to us, behind a private key. Anyone who has your access key can use your balance up to its daily limit. If it is lost or leaked, replace it on the top-up page. Our server uses read-only access to the vehicle database. No method of storage or transmission is completely secure.</p>
 <h2 id="9-your-rights">9. Your rights</h2>
 <p><strong>EEA, UK and Switzerland.</strong> You may ask for access, correction, erasure, restriction and portability of your data, and object to processing based on legitimate interests. You may complain to the Latvian supervisory authority, <em>Datu valsts inspekcija</em> (dvi.gov.lv), or to your local authority.</p>
 <p><strong>United States.</strong> Depending on your state, you may have the right to access, correct or delete your data. We do not sell it or use it for targeted advertising.</p>
-<p>E-mail <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a>. Because we have no accounts, tell us the wallet address or transaction concerned. We may ask you to prove that the wallet is yours, for example by signing a short message. <strong>Never send us a private key or recovery phrase.</strong> We answer within one month.</p>
+<p>E-mail <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a>. Because we do not know your name, tell us the wallet address or transaction concerned. We may ask you to prove that the wallet is yours, for example by signing a short message. <strong>Never send us a private key or recovery phrase.</strong> We answer within one month.</p>
 <p>We cannot erase data from the blockchain, and we must keep records that the law requires.</p>
 <h2 id="10-children">10. Children</h2>
 <p>The service is not directed at children, and payments are for people aged 18 or over. We do not knowingly collect data from children under 13. If you believe a child has used the service, contact us.</p>

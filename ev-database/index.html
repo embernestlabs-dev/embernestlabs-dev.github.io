@@ -35,7 +35,8 @@
 <li><a href="#quick-start">Quick start</a></li>
 <li><a href="#tools">Tools</a></li>
 <li><a href="#levels-and-prices">Levels and prices</a></li>
-<li><a href="#how-to-pay">How to pay</a></li>
+<li><a href="#prepaid-balance">Prepaid balance</a></li>
+<li><a href="#how-to-pay-without-a-balance">How to pay without a balance</a></li>
 <li><a href="#web-addresses">Web addresses</a></li>
 <li><a href="#answers">Answers</a></li>
 <li><a href="#limits">Limits</a></li>
@@ -47,7 +48,7 @@
 </div>
 </details>
     
-<p><strong>EV Atlas - Electric Vehicle database</strong> (EV Atlas for short) gives AI assistants, programs and people structured specifications of electric vehicles sold. Search is free. Detailed specifications are paid per lookup in USDC, with no account and no subscription.</p>
+<p><strong>EV Atlas - Electric Vehicle database</strong> (EV Atlas for short) gives AI assistants, programs and people structured specifications of electric vehicles sold. Search is free. Detailed specifications are paid in USDC: per lookup without an account, or from a prepaid balance that works inside Claude, ChatGPT and other AI apps.</p>
 <p><strong>Addresses</strong></p>
 <div class="doc__table" tabindex="0"><table>
 <thead>
@@ -60,6 +61,14 @@
 <tr>
 <td><code>https://ev-mcp.evatlas.workers.dev/ev</code></td>
 <td>MCP server for AI assistants and agents</td>
+</tr>
+<tr>
+<td><code>https://ev-mcp.evatlas.workers.dev/app</code></td>
+<td>The same MCP server for buyers with a <a href="#prepaid-balance">prepaid balance</a></td>
+</tr>
+<tr>
+<td><code>https://ev-mcp.evatlas.workers.dev/topup</code></td>
+<td>Page to top up, see or refund a prepaid balance</td>
 </tr>
 <tr>
 <td><code>https://ev-mcp.evatlas.workers.dev/api</code></td>
@@ -177,7 +186,7 @@
 <li>"Which electric vans with nine seats are there?"</li>
 <li>"Which EV data fields can I get, and what do they cost?"</li>
 </ul>
-<p>These are free. For paid details, the assistant shows the price first. AI apps usually have no wallet of their own, so to pay you use one of the ways under <em>How to pay</em>.</p>
+<p>These are free. For paid details, the assistant shows the price first. AI apps usually have no wallet of their own. To get paid answers in the chat, use a <a href="#prepaid-balance">prepaid balance</a>.</p>
 <h2 id="tools">Tools</h2>
 <div class="doc__table" tabindex="0"><table>
 <thead>
@@ -254,7 +263,66 @@
 <li><strong>L3 Pro:</strong> L2 plus home and fast charging tables, long-trip times, battery cells and warranty, and platform.</li>
 </ul>
 <p>An unknown vehicle, an invalid filter or a query with no matches is free.</p>
-<h2 id="how-to-pay">How to pay</h2>
+<h2 id="prepaid-balance">Prepaid balance</h2>
+<p>Pay once, then ask in Claude, ChatGPT or another AI app. You need a wallet only for the top-up, not in the chat.</p>
+<h3 id="1-top-up">1. Top up</h3>
+<ol>
+<li>Open <code>https://ev-mcp.evatlas.workers.dev/topup</code>.</li>
+<li>Save the access key the page shows you. It works like a password, and we cannot show it again.</li>
+<li>Choose 2, 5, 10 or 25 USDC and pay with your wallet on the Base network. You need no ETH.</li>
+</ol>
+<p><strong>Monthly top-ups (optional).</strong> Choose <em>Monthly, 3 times</em> or <em>Monthly, 6 times</em>. You pay the first amount today and sign the later ones in advance, one signature per month.</p>
+<ul>
+<li>Each signature is fixed to one amount, one date and our address. Nobody can collect it early, twice or for more.</li>
+<li>Keep enough USDC in the wallet on each date. If there is too little, we try again for 7 days and then skip that month. There is no fee or debt.</li>
+<li>It ends by itself after the last payment. To stop earlier, open the top-up page, choose <strong>I have a key</strong> and press <strong>Cancel monthly top-ups</strong>.</li>
+<li>A month is skipped if your balance would pass 100 USDC.</li>
+</ul>
+<h3 id="2-connect-your-ai-app">2. Connect your AI app</h3>
+<div class="doc__table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Server address (URL)</td>
+<td><code>https://ev-mcp.evatlas.workers.dev/app</code></td>
+</tr>
+<tr>
+<td>Sign-in / authentication</td>
+<td>OAuth</td>
+</tr>
+</tbody>
+</table></div>
+<p>A sign-in page opens. Paste your access key there. <strong>Never paste it into the chat.</strong></p>
+<p>Programs without a sign-in page can send the key as an API key: <code>Authorization: Bearer evk_…</code>. For Claude Code:</p>
+<pre><code>claude mcp add --transport http ev-atlas https://ev-mcp.evatlas.workers.dev/app
+</code></pre>
+<p>Then type <code>/mcp</code> and choose to sign in.</p>
+<h3 id="3-ask">3. Ask</h3>
+<p>Search is free. Paid answers cost the same as paying per call. Each one shows its cost and what is left. You can also ask: <em>"What is my EV Atlas balance?"</em></p>
+<h3 id="good-to-know">Good to know</h3>
+<ul>
+<li><strong>Daily limit:</strong> a new balance can spend at most 2 USDC in 24 hours. Change it on the top-up page. Your AI app may buy answers without asking each time, so keep the limit at a level you are comfortable with.</li>
+<li><strong>Not charged:</strong> mistakes, unknown cars, searches without matches, and the same question again within 10 minutes.</li>
+<li><strong>Lost or leaked key:</strong> on the top-up page choose <strong>I have a key → I lost my key</strong>, and sign with the wallet that made the first top-up. The balance moves to a new key and the old one stops working.</li>
+<li><strong>Payment not confirmed?</strong> Do not pay again. If the USDC left your wallet, it is added to your balance automatically.</li>
+<li><strong>Most a balance can hold:</strong> 100 USDC.</li>
+</ul>
+<h3 id="terms-of-the-prepaid-balance">Terms of the prepaid balance</h3>
+<ol>
+<li>The balance can be used only for EV Atlas data. It earns no interest and cannot be passed on or paid out to anyone else.</li>
+<li>Unused credit expires 24 months after your last top-up or purchase. The top-up page shows the date, and you can also ask your AI app for it. Expired credit is not refunded.</li>
+<li>Until it expires, you can withdraw at any time and get the unused balance back: open the top-up page, choose <strong>I have a key → Show balance</strong> and press <strong>Withdraw from contract here</strong>, then <strong>Confirm withdrawal</strong>. You can also e-mail us. We send the refund within 14 days. We send it in USDC on Base, only to the wallet that made the first top-up. Data already delivered is not refunded. We never refund to a different address.</li>
+<li>If we close the service, we refund unused balances to that wallet.</li>
+<li>Monthly top-ups are optional, end after 3 or 6 payments and can be cancelled at any time without a reason. Credit already paid for stays in your balance.</li>
+<li>Buyers must be 18 or over.</li>
+<li>Keep your access key private. Tell us or replace the key at once if someone else has it. We cannot return what was used before that.</li>
+</ol>
+<h2 id="how-to-pay-without-a-balance">How to pay without a balance</h2>
 <p>Payments use the open x402 standard with <strong>USDC on the Base network</strong>. You need no ETH. You must be 18 or over to buy.</p>
 <p><strong>The receiver is always <code>0x04aEE45B503191F2a1D5DebAa3B057Ac44b4Bc58</code>. Do not approve a payment to any other address.</strong></p>
 <h3 id="by-hand-in-the-browser">By hand, in the browser</h3>
@@ -265,7 +333,7 @@
 <li>You get a table, a JSON download and a link to the receipt.</li>
 </ol>
 <h3 id="from-an-ai-chat">From an AI chat</h3>
-<p>Add a wallet connector that supports x402, such as Coinbase's Wallet MCP (<code>https://wallet-mcp.coinbase.com</code>). The assistant can then buy through the web addresses, and you approve the payment in your wallet. This wallet is a separate service with its own terms. We do not operate it.</p>
+<p>A <a href="#prepaid-balance">prepaid balance</a> is the simplest way. Or add a wallet connector that supports x402, such as Coinbase's Wallet MCP (<code>https://wallet-mcp.coinbase.com</code>). The assistant can then buy through the web addresses, and you approve the payment in your wallet. This wallet is a separate service with its own terms. We do not operate it.</p>
 <h3 id="from-your-own-program">From your own program</h3>
 <p>Any x402 client works:</p>
 <ol>
@@ -350,6 +418,14 @@
 <tr>
 <td><code>Payment required</code></td>
 <td>Normal: this is the price request. Pay with one of the ways above</td>
+</tr>
+<tr>
+<td>"This costs … and your balance is …" or "would pass your daily limit"</td>
+<td>Add to your balance or change the daily limit on the top-up page. You were not charged</td>
+</tr>
+<tr>
+<td>The AI app asks you to sign in again</td>
+<td>Paste your access key on the sign-in page. If you replaced a lost key, use the new one</td>
 </tr>
 <tr>
 <td><code>Unknown vehicle_id</code></td>

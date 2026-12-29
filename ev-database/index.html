@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EV Database documentation – EmberNest Labs</title>
-  <meta name="description" content="How to use EV Database in Claude, ChatGPT, Gemini, Grok and other AI apps: setup, tools, prices, payment in USDC on Base, and web addresses for programs.">
+  <title>EV Atlas - Electric Vehicle database: documentation – EmberNest Labs</title>
+  <meta name="description" content="How to use EV Atlas - Electric Vehicle database in Claude, ChatGPT, Gemini, Grok and other AI apps: setup, tools, prices, payment in USDC on Base, and web addresses for programs.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://embernestlabs-dev.github.io/ev-database/">
   <meta name="theme-color" content="#070b14">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EmberNest Labs">
-  <meta property="og:title" content="EV Database documentation – EmberNest Labs">
-  <meta property="og:description" content="How to use EV Database in Claude, ChatGPT, Gemini, Grok and other AI apps: setup, tools, prices, payment in USDC on Base, and web addresses for programs.">
+  <meta property="og:title" content="EV Atlas - Electric Vehicle database: documentation – EmberNest Labs">
+  <meta property="og:description" content="How to use EV Atlas - Electric Vehicle database in Claude, ChatGPT, Gemini, Grok and other AI apps: setup, tools, prices, payment in USDC on Base, and web addresses for programs.">
   <meta property="og:url" content="https://embernestlabs-dev.github.io/ev-database/">
   <meta property="og:image" content="https://embernestlabs-dev.github.io/assets/img/og-image.jpg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -28,7 +28,7 @@
     </div>
   </header>
   <main id="main" class="doc container">
-    <h1 id="ev-database-documentation">EV Database: documentation</h1>
+    <h1 id="ev-atlas-electric-vehicle-database-documentation">EV Atlas - Electric Vehicle database: documentation</h1>
     <details class="doc__toc"><summary>On this page</summary><div class="toc">
 <ul>
 <li><a href="#what-is-in-the-database">What is in the database</a></li>
@@ -47,7 +47,7 @@
 </div>
 </details>
     
-<p>EV Database gives AI assistants, programs and people structured specifications of electric vehicles sold. Search is free. Detailed specifications are paid per lookup in USDC, with no account and no subscription.</p>
+<p><strong>EV Atlas - Electric Vehicle database</strong> (EV Atlas for short) gives AI assistants, programs and people structured specifications of electric vehicles sold. Search is free. Detailed specifications are paid per lookup in USDC, with no account and no subscription.</p>
 <p><strong>Addresses</strong></p>
 <div class="doc__table" tabindex="0"><table>
 <thead>
@@ -79,7 +79,7 @@
 <li>Not every value is known for every vehicle. Unknown values are left out of the answer.</li>
 </ul>
 <h2 id="quick-start">Quick start</h2>
-<p>Any AI app that accepts a remote MCP server can use EV Database. These are the details to enter:</p>
+<p>Any AI app that accepts a remote MCP server can use EV Atlas. These are the details to enter:</p>
 <div class="doc__table" tabindex="0"><table>
 <thead>
 <tr>
@@ -90,7 +90,7 @@
 <tbody>
 <tr>
 <td>Name</td>
-<td><code>EV Database</code> (or <code>ev-database</code> where spaces are not allowed)</td>
+<td><code>EV Atlas - Electric Vehicle database</code>, or <code>EV Atlas</code> if the field is short (or <code>ev-atlas</code> where spaces are not allowed)</td>
 </tr>
 <tr>
 <td>Server address (URL)</td>
@@ -124,7 +124,7 @@
 <li>Select the plus button, then <strong>Add custom MCP server</strong>.</li>
 <li>Enter the name, description and URL. Authentication: <strong>No authentication</strong>.</li>
 <li>Tick <strong>I understand and want to continue</strong>, then select <strong>Create as a plugin</strong> and install it.</li>
-<li>In a chat, type <code>@</code> and choose EV Database.</li>
+<li>In a chat, type <code>@</code> and choose EV Atlas.</li>
 </ol>
 <p>Whether you see this option depends on your plan and workspace settings.</p>
 <h3 id="gemini-app">Gemini app</h3>
@@ -136,7 +136,7 @@
 <p>Google currently offers this only in the United States, in English, to people aged 18 or over with a personal Google Account and History turned on.</p>
 <h3 id="gemini-cli">Gemini CLI</h3>
 <p>Add this to <code>settings.json</code>:</p>
-<pre><code>{ &quot;mcpServers&quot;: { &quot;ev-database&quot;: { &quot;httpUrl&quot;: &quot;https://ev-mcp.evatlas.workers.dev/ev&quot; } } }
+<pre><code>{ &quot;mcpServers&quot;: { &quot;ev-atlas&quot;: { &quot;httpUrl&quot;: &quot;https://ev-mcp.evatlas.workers.dev/ev&quot; } } }
 </code></pre>
 <h3 id="grok">Grok</h3>
 <ol>
@@ -146,7 +146,7 @@
 <h3 id="mistral-le-chat-vibe">Mistral (Le Chat / Vibe)</h3>
 <ol>
 <li>Open <strong>Connectors</strong>, click <strong>+ Add Connector</strong> and choose the <strong>Custom MCP Connector</strong> tab.</li>
-<li>Name: <code>ev-database</code>. Enter the URL and description, then click <strong>Connect</strong>.</li>
+<li>Name: <code>ev-atlas</code>. Enter the URL and description, then click <strong>Connect</strong>.</li>
 </ol>
 <p>In an organisation, only an administrator can do this.</p>
 <h3 id="perplexity">Perplexity</h3>
@@ -163,17 +163,17 @@
 </ol>
 <p>This is for agents built in Copilot Studio, not for the general Copilot chat.</p>
 <h3 id="claude-code">Claude Code</h3>
-<pre><code>claude mcp add --transport http ev-database https://ev-mcp.evatlas.workers.dev/ev
+<pre><code>claude mcp add --transport http ev-atlas https://ev-mcp.evatlas.workers.dev/ev
 </code></pre>
 <h3 id="cursor">Cursor</h3>
 <p>Add this to <code>mcp.json</code>:</p>
-<pre><code>{ &quot;mcpServers&quot;: { &quot;ev-database&quot;: { &quot;url&quot;: &quot;https://ev-mcp.evatlas.workers.dev/ev&quot; } } }
+<pre><code>{ &quot;mcpServers&quot;: { &quot;ev-atlas&quot;: { &quot;url&quot;: &quot;https://ev-mcp.evatlas.workers.dev/ev&quot; } } }
 </code></pre>
 <h3 id="vs-code-github-copilot">VS Code (GitHub Copilot)</h3>
 <p>Open the Command Palette, run <strong>MCP: Add Server</strong>, choose <strong>HTTP</strong> and enter the URL.</p>
 <h3 id="try-asking">Try asking</h3>
 <ul>
-<li>"Find electric SUVs from BMW in EV Database."</li>
+<li>"Find electric SUVs from BMW in EV Atlas."</li>
 <li>"Which electric vans with nine seats are there?"</li>
 <li>"Which EV data fields can I get, and what do they cost?"</li>
 </ul>
@@ -391,15 +391,15 @@
 <h2 id="contact-and-privacy">Contact and privacy</h2>
 <ul>
 <li>Support and security reports: <strong><a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></strong></li>
-<li>Privacy: <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Database Privacy Policy</a></li>
+<li>Privacy: <a href="/EV_DATABASE_PRIVACY_POLICY.html">Privacy Policy of EV Atlas - Electric Vehicle database</a></li>
 </ul>
   </main>
   <footer class="footer">
     <div class="container footer__inner">
       <nav aria-label="Footer">
         <a href="/">Home</a>
-        <a href="/ev-database/">EV Database documentation</a>
-        <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Database privacy</a>
+        <a href="/ev-database/">EV Atlas database documentation</a>
+        <a href="/EV_DATABASE_PRIVACY_POLICY.html">EV Atlas database privacy</a>
         <a href="/PRIVACY_POLICY_1.0.html">Apps privacy</a>
       </nav>
       <p class="footer__copy">© 2026 EmberNest Labs</p>

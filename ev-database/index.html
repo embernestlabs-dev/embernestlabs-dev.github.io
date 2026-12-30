@@ -76,7 +76,7 @@
 </tr>
 <tr>
 <td><code>https://ev-mcp.evatlas.workers.dev/pay</code></td>
-<td>Page for buying by hand with a browser wallet</td>
+<td>Page for buying by hand with a phone or PC wallet</td>
 </tr>
 </tbody>
 </table></div>
@@ -327,11 +327,19 @@
 <p><strong>The receiver is always <code>0x04aEE45B503191F2a1D5DebAa3B057Ac44b4Bc58</code>. Do not approve a payment to any other address.</strong></p>
 <h3 id="by-hand-in-the-browser">By hand, in the browser</h3>
 <ol>
-<li>Open <code>https://ev-mcp.evatlas.workers.dev/pay</code> in a browser with a wallet such as MetaMask.</li>
+<li>Open <code>https://ev-mcp.evatlas.workers.dev/pay</code> on a phone or PC.</li>
 <li>Choose 1 to 3 vehicles and a level.</li>
-<li>Click <strong>Connect wallet and pay</strong> and check the amount and receiver before you sign.</li>
+<li>Click <strong>Connect wallet and pay</strong>, choose your wallet, and check the amount and receiver before you sign.</li>
 <li>You get a table, a JSON download and a link to the receipt.</li>
 </ol>
+<p><strong>Which wallets work?</strong> Any wallet of your own that supports the Base network and WalletConnect:</p>
+<ul>
+<li><strong>Phone:</strong> choose <strong>Connect a wallet app</strong>, approve in the app and come back. Or open the page inside MetaMask, Coinbase Wallet, Trust Wallet or Phantom.</li>
+<li><strong>PC, wallet in the browser:</strong> choose it from the list.</li>
+<li><strong>PC, wallet on your phone:</strong> choose <strong>Phone or PC wallet</strong> and scan the code with the wallet app.</li>
+<li><strong>PC, wallet program such as Ledger Wallet:</strong> choose <strong>Phone or PC wallet</strong>, press <strong>Copy link</strong> and paste it under WalletConnect in the program.</li>
+</ul>
+<p>An account at an exchange, such as Binance or Revolut, cannot sign payments. First send USDC on Base to your own wallet.</p>
 <h3 id="from-an-ai-chat">From an AI chat</h3>
 <p>A <a href="#prepaid-balance">prepaid balance</a> is the simplest way. Or add a wallet connector that supports x402, such as Coinbase's Wallet MCP (<code>https://wallet-mcp.coinbase.com</code>). The assistant can then buy through the web addresses, and you approve the payment in your wallet. This wallet is a separate service with its own terms. We do not operate it.</p>
 <h3 id="from-your-own-program">From your own program</h3>

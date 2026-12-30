@@ -31,7 +31,7 @@
     <h1 id="privacy-policy-ev-atlas-electric-vehicle-database">Privacy Policy: EV Atlas - Electric Vehicle database</h1>
     
     
-<p><strong>Last updated:</strong> 29 December 2026</p>
+<p><strong>Last updated:</strong> 30 December 2026</p>
 <p><strong>Service provider / data controller:</strong> EmberNest Labs ("we", "us")</p>
 <p><strong>Contact for privacy questions:</strong> <a href="mailto:embernestlabs@gmail.com">embernestlabs@gmail.com</a></p>
 <p>This policy covers the service EV Atlas - Electric Vehicle database: the MCP server, the web addresses, the payment page and the prepaid balance at <code>ev-mcp.evatlas.workers.dev</code>. The EV Atlas Android app and our other apps and games have their own <a href="/PRIVACY_POLICY_1.0.html">Privacy Policy</a>.</p>
@@ -133,7 +133,8 @@
 <p>We never receive your private key or recovery phrase. A wallet address alone usually does not tell us who you are, but it can be personal data, so we treat it as such.</p>
 <p>Please do not put personal information in search words. The service does not need any.</p>
 <h2 id="3-the-payment-and-top-up-pages">3. The payment and top-up pages</h2>
-<p>The page at <code>/pay</code> sets no cookies and loads no analytics. When you click to pay, it asks your wallet for your address and USDC balance. The balance is checked in your browser and is not sent to us. We receive your address and signature only when you sign a payment.</p>
+<p>The page at <code>/pay</code> sets no cookies and loads no analytics. When you click to pay, it asks your wallet for your address and USDC balance. The balance is checked in your browser and is not sent to us. We receive your address and signature only when you sign a payment. The cars and level you chose are kept in the page address, so if you open the page inside a wallet app, that app and its link service can see them.</p>
+<p>If you choose to connect a phone or PC wallet app, the page uses <strong>WalletConnect</strong>. Only then does your browser contact its servers, which carry encrypted messages between this page and your wallet. They see your IP address and technical data, but cannot read the messages. The connection details are stored in your browser until the connection ends or expires. This applies to both <code>/pay</code> and <code>/topup</code>.</p>
 <p>The page at <code>/topup</code> makes your access key in your browser. The key is sent to us when you use it, but we store only its fingerprint. The sign-in page sets one short-lived cookie that protects the form. It is not used for tracking.</p>
 <h2 id="4-legal-bases-gdpr-and-uk-gdpr">4. Legal bases (GDPR and UK GDPR)</h2>
 <ul>
@@ -166,6 +167,11 @@
 <td><strong>Base network and its access providers</strong> (currently Base, PublicNode and 1RPC)</td>
 <td>Check and carry out payments</td>
 <td>Wallet address and payment authorisation. Our server contacts them, so they do not get your IP address from us</td>
+</tr>
+<tr>
+<td><strong>WalletConnect (Reown)</strong></td>
+<td>Connects a phone or PC wallet app, only if you choose it</td>
+<td>IP address, technical data and encrypted messages, directly from your browser</td>
 </tr>
 <tr>
 <td><strong>Google (Gmail)</strong></td>
